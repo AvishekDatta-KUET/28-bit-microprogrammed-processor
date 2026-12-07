@@ -1,0 +1,19 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+
+# Temporary, backup, and autosave files
+*.tmp
+*.temp
+*.bak
+*.old
+*.log
+*.autosave
+~$*
+
+# Keep the Logisim .circ project files tracked.
