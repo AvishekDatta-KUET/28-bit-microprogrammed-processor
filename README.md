@@ -222,8 +222,11 @@ Khulna University of Engineering & Technology (KUET)
 
 ## License
 
-No open-source license is currently included. Please obtain agreement from all project contributors before adding a license or authorizing reuse and redistribution.
+This project is presented for academic and portfolio purposes.
 
+No open-source license has been applied. All rights to the project materials remain with their respective contributors.
+
+For permission to reuse or redistribute any part of this project, please contact the contributors.
 ---
 
 <p align="center">
